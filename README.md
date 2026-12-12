@@ -14,15 +14,15 @@ Zero-copy C++26 specification and Apache Parquet (ZSTD level 6) conversion SDK f
 
 ## 3. Direct Audit Pack Download (Cloudflare R2 Edge — 300.63 MiB)
 * **Direct Archive Download (`315,228,160` bytes):**  
-  `https://r2.dev`
+  `https://pub-c0404f41e992441e9aff663bedb1fe34.r2.dev/hyperion_hft_zero_trust_audit_v2.tar`
 * **SHA-256 Checksum File:**  
-  `https://r2.dev`
+  `https://pub-c0404f41e992441e9aff663bedb1fe34.r2.dev/hyperion_hft_zero_trust_audit_v2.tar.sha256`
 * **Expected SHA-256:**  
   `ccfb74d25842e2f102ccc7931c41ea827c34dddef012fb5514c92e9639294de9`
 
 ### Quick Verification Command
 ```bash
-git clone https://github.com
+git clone https://github.com/hyperion-cortex/hyperion-schema-v16-audit.git
 cd hyperion-schema-v16-audit
 chmod +x verify_audit_pack.sh
 ./verify_audit_pack.sh
